@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T07:32:23.057Z",
+        "reason": "Claude: the user asked for an advertising banner on the main page; the announcement ticker is that ad, pauses on hover and can be closed"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-02T07:32:23.203Z",
+        "reason": "Claude: palette rose-grey-green dealt by taste-skill start.mjs for this trade, not picked by reflex"
+      }
+    ]
+  }
+}
