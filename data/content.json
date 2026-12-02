@@ -1,0 +1,311 @@
+{
+  "version": 1,
+  "banners": [
+    {
+      "id": "b1",
+      "active": true,
+      "tag": "Набор открыт",
+      "title": "Приходите учиться в Renessans 3",
+      "text": "Science на английском, математика, подготовка в Президентскую школу и в вуз. Первое занятие — пробное и бесплатное.",
+      "cta": "Записаться на пробный урок",
+      "link": "#apply",
+      "tone": "green"
+    },
+    {
+      "id": "b2",
+      "active": true,
+      "tag": "Новый поток",
+      "title": "Подготовка в Президентскую школу",
+      "text": "Логика, математика и английский в формате вступительных заданий. Каждую неделю — пробный тест с разбором.",
+      "cta": "Узнать о курсе",
+      "link": "#/course/c-president",
+      "tone": "orange"
+    }
+  ],
+  "tracks": [
+    { "id": "science", "title": "Science in English", "short": "Биология, химия, физика на английском", "color": "green" },
+    { "id": "math", "title": "Математика", "short": "Алгебра, геометрия, задачи на логику", "color": "blue" },
+    { "id": "president", "title": "Президентская школа", "short": "Подготовка к вступительным испытаниям", "color": "orange" },
+    { "id": "university", "title": "Подготовка в вуз", "short": "Абитуриентский тест по профильным предметам", "color": "red" }
+  ],
+  "courses": [
+    {
+      "id": "c-bio",
+      "track": "science",
+      "subject": "biology",
+      "title": "Biology in English: The Living Cell",
+      "desc": "Клетка, фотосинтез и ДНК — на английском, с терминами и переводом.",
+      "level": "7–9 класс",
+      "teacherId": "u-teacher",
+      "lessons": [
+        {
+          "id": "l-bio-1",
+          "title": "Cell structure",
+          "body": "## What is a cell?\nThe **cell** is the smallest unit of life. Every living thing is made of one or more cells.\n\n## Main parts\n- **Cell membrane** — a thin layer that controls what goes in and out.\n- **Cytoplasm** — a jelly-like liquid where reactions happen.\n- **Nucleus** — the control centre; it holds the DNA.\n- **Mitochondria** — release energy from food (cellular respiration).\n\n## Plant cells have more\nPlant cells also have a **cell wall**, **chloroplasts** and a large **vacuole**.\n\n> Remember: animal cells have no cell wall and no chloroplasts.",
+          "vocab": [["cell", "клетка"], ["membrane", "мембрана"], ["nucleus", "ядро"], ["cell wall", "клеточная стенка"], ["vacuole", "вакуоль"]],
+          "testId": "t-bio-cell"
+        },
+        {
+          "id": "l-bio-2",
+          "title": "Photosynthesis",
+          "body": "## How plants make food\nPlants use **light energy** to turn carbon dioxide and water into glucose and oxygen.\n\n`6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂`\n\n## Where does it happen?\nIn the **chloroplasts**. They contain **chlorophyll**, a green pigment that absorbs light.\n\n## What does the plant need?\n- light\n- carbon dioxide (from the air)\n- water (from the soil)",
+          "vocab": [["photosynthesis", "фотосинтез"], ["glucose", "глюкоза"], ["chlorophyll", "хлорофилл"], ["carbon dioxide", "углекислый газ"]]
+        },
+        {
+          "id": "l-bio-3",
+          "title": "DNA and genes",
+          "body": "## The code of life\n**DNA** (deoxyribonucleic acid) carries genetic information. Its shape is a **double helix**.\n\n## Bases\nDNA has four bases: **A, T, G, C**. They always pair the same way:\n- A pairs with T\n- G pairs with C\n\n## Genes\nA **gene** is a section of DNA that codes for one protein.",
+          "vocab": [["double helix", "двойная спираль"], ["gene", "ген"], ["base pair", "пара оснований"], ["protein", "белок"]]
+        }
+      ]
+    },
+    {
+      "id": "c-chem",
+      "track": "science",
+      "subject": "chemistry",
+      "title": "Chemistry in English: Atoms and Reactions",
+      "desc": "Строение атома, таблица Менделеева и реакции — на английском.",
+      "level": "8–10 класс",
+      "teacherId": "u-teacher",
+      "lessons": [
+        {
+          "id": "l-chem-1",
+          "title": "The atom",
+          "body": "## Inside an atom\nAn atom has a small **nucleus** in the centre with **protons** (+) and **neutrons** (0). **Electrons** (−) move around the nucleus in **shells**.\n\n## Atomic number\nThe **atomic number** is the number of protons. It tells you which element it is.\n\n> Carbon has 6 protons, so its atomic number is 6.",
+          "vocab": [["proton", "протон"], ["neutron", "нейтрон"], ["electron", "электрон"], ["atomic number", "порядковый номер"], ["shell", "электронная оболочка"]],
+          "testId": "t-chem-atom"
+        },
+        {
+          "id": "l-chem-2",
+          "title": "Chemical reactions",
+          "body": "## Reactants and products\nIn a reaction, **reactants** change into **products**. Atoms are not created or destroyed — they are rearranged.\n\n`2H₂ + O₂ → 2H₂O`\n\n## Signs of a reaction\n- a gas is given off\n- the colour changes\n- the temperature changes\n- a solid (precipitate) forms",
+          "vocab": [["reactant", "реагент"], ["product", "продукт реакции"], ["precipitate", "осадок"], ["equation", "уравнение"]]
+        },
+        {
+          "id": "l-chem-3",
+          "title": "Acids and bases",
+          "body": "## The pH scale\nThe **pH scale** goes from 0 to 14.\n- pH below 7 — **acid** (lemon juice)\n- pH 7 — **neutral** (pure water)\n- pH above 7 — **base / alkali** (soap)\n\n## Neutralisation\nAcid + base → salt + water",
+          "vocab": [["acid", "кислота"], ["base", "основание"], ["neutral", "нейтральный"], ["salt", "соль"]]
+        }
+      ]
+    },
+    {
+      "id": "c-phys",
+      "track": "science",
+      "subject": "physics",
+      "title": "Physics in English: Motion and Energy",
+      "desc": "Скорость, силы, энергия и электричество — с формулами и задачами.",
+      "level": "8–10 класс",
+      "teacherId": "u-teacher2",
+      "lessons": [
+        {
+          "id": "l-phys-1",
+          "title": "Speed and velocity",
+          "body": "## Speed\n**Speed** shows how fast something moves.\n\n`speed = distance / time`  (v = s / t)\n\nThe unit is **metres per second** (m/s).\n\n## Velocity\n**Velocity** is speed in a given direction.\n\n> A car travels 100 m in 5 s. Its speed is 100 / 5 = 20 m/s.",
+          "vocab": [["speed", "скорость"], ["distance", "расстояние"], ["velocity", "скорость (вектор)"], ["direction", "направление"]],
+          "testId": "t-phys-motion"
+        },
+        {
+          "id": "l-phys-2",
+          "title": "Forces",
+          "body": "## What is a force?\nA **force** is a push or a pull. It is measured in **newtons** (N).\n\n## Newton's second law\n`F = m × a`\n\n## Types of force\n- **gravity** (weight)\n- **friction**\n- **air resistance**\n- **tension**",
+          "vocab": [["force", "сила"], ["friction", "трение"], ["weight", "вес"], ["acceleration", "ускорение"]]
+        },
+        {
+          "id": "l-phys-3",
+          "title": "Energy",
+          "body": "## Kinetic and potential\n- **Kinetic energy** — energy of motion: `Eₖ = ½mv²`\n- **Potential energy** — stored energy of height: `Eₚ = mgh`\n\n## Conservation of energy\nEnergy cannot be created or destroyed. It only changes from one form to another.",
+          "vocab": [["kinetic energy", "кинетическая энергия"], ["potential energy", "потенциальная энергия"], ["conservation", "сохранение"]]
+        }
+      ]
+    },
+    {
+      "id": "c-math",
+      "track": "math",
+      "subject": "math",
+      "title": "Математика: алгебра и геометрия",
+      "desc": "Уравнения, проценты, функции и геометрия — от основ до олимпиадных задач.",
+      "level": "6–11 класс",
+      "teacherId": "u-teacher2",
+      "lessons": [
+        {
+          "id": "l-math-1",
+          "title": "Линейные уравнения",
+          "body": "## Что это\nЛинейное уравнение имеет вид `ax + b = 0`, где a ≠ 0.\n\n## Как решать\n1. Перенести числа в одну сторону, x — в другую.\n2. Разделить на коэффициент при x.\n\n> 3x + 6 = 0 → 3x = −6 → **x = −2**",
+          "vocab": [["equation", "уравнение"], ["variable", "переменная"], ["coefficient", "коэффициент"]],
+          "testId": "t-math-alg"
+        },
+        {
+          "id": "l-math-2",
+          "title": "Квадратные уравнения",
+          "body": "## Формула\nДля `ax² + bx + c = 0` дискриминант `D = b² − 4ac`.\n\n- D > 0 — два корня\n- D = 0 — один корень\n- D < 0 — действительных корней нет\n\n`x = (−b ± √D) / 2a`\n\n> x² − 5x + 6 = 0: D = 25 − 24 = 1, **x = 2 и x = 3**",
+          "vocab": [["quadratic", "квадратный"], ["discriminant", "дискриминант"], ["root", "корень"]]
+        },
+        {
+          "id": "l-math-3",
+          "title": "Проценты",
+          "body": "## Главное правило\n1% — это одна сотая числа.\n\n`p% от числа N = N × p / 100`\n\n## Изменение на процент\n- увеличить на 20% → умножить на 1,2\n- уменьшить на 20% → умножить на 0,8\n\n> Цена 50 000 сум выросла на 10% → 55 000 сум",
+          "vocab": [["percent", "процент"], ["increase", "увеличение"], ["decrease", "уменьшение"]]
+        }
+      ]
+    },
+    {
+      "id": "c-president",
+      "track": "president",
+      "subject": "logic",
+      "title": "Подготовка в Президентскую школу",
+      "desc": "Логика, математика и английский в формате вступительных испытаний.",
+      "level": "4–6 класс",
+      "teacherId": "u-teacher",
+      "lessons": [
+        {
+          "id": "l-pr-1",
+          "title": "Числовые закономерности",
+          "body": "## Ищем правило\nВ задачах на последовательности ищут, как получается следующее число.\n\n- 2, 4, 8, 16 … — каждый раз ×2 → **32**\n- 1, 4, 9, 16 … — квадраты чисел → **25**\n- 1, 1, 2, 3, 5 … — сумма двух предыдущих → **8**\n\n> Совет: сначала посмотрите на разность соседних чисел, потом на отношение.",
+          "vocab": [["sequence", "последовательность"], ["pattern", "закономерность"], ["next term", "следующий член"]],
+          "testId": "t-president"
+        },
+        {
+          "id": "l-pr-2",
+          "title": "Логические задачи",
+          "body": "## Метод таблицы\nКогда в задаче несколько людей и признаков, рисуйте таблицу и вычёркивайте невозможное.\n\n## Пример\nАня, Боря и Вова любят разные фрукты: яблоко, грушу, банан. Аня не любит банан, Боря любит грушу. Кто любит банан?\n\n> Боря — груша, Аня — не банан → яблоко. **Вова — банан.**",
+          "vocab": [["logic", "логика"], ["statement", "утверждение"], ["true / false", "истина / ложь"]]
+        },
+        {
+          "id": "l-pr-3",
+          "title": "Reading in English",
+          "body": "## How to read a text in the exam\n1. Read the **questions** first.\n2. **Skim** the text — find the main idea.\n3. **Scan** for key words from the questions.\n4. Check every answer in the text.\n\n> Don't translate every word. Look for the meaning of the sentence.",
+          "vocab": [["skim", "просмотреть бегло"], ["scan", "искать конкретное"], ["main idea", "главная мысль"]]
+        }
+      ]
+    },
+    {
+      "id": "c-uni",
+      "track": "university",
+      "subject": "mixed",
+      "title": "Подготовка в вуз: профильные предметы",
+      "desc": "Тренировка абитуриентского теста: математика, биология, химия, английский.",
+      "level": "10–11 класс",
+      "teacherId": "u-teacher2",
+      "lessons": [
+        {
+          "id": "l-uni-1",
+          "title": "Стратегия теста",
+          "body": "## Время\nРазделите время на блоки: сначала лёгкие вопросы, потом сложные.\n\n## Правило 1 минуты\nЕсли не знаете ответ за минуту — отметьте и идите дальше.\n\n## Исключение вариантов\nДаже не зная ответа, часто можно убрать 2 неверных варианта.",
+          "vocab": [["time management", "управление временем"], ["eliminate", "исключить"]],
+          "testId": "t-uni"
+        },
+        {
+          "id": "l-uni-2",
+          "title": "Функции и графики",
+          "body": "## Линейная функция\n`y = kx + b`: k — наклон, b — точка пересечения с осью y.\n\n## Парабола\n`y = ax² + bx + c`: при a > 0 ветви вверх, при a < 0 — вниз.\n\nВершина: `x₀ = −b / 2a`",
+          "vocab": [["function", "функция"], ["graph", "график"], ["slope", "наклон"], ["vertex", "вершина"]]
+        }
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "t-bio-cell",
+      "title": "Cell structure — quiz",
+      "track": "science",
+      "subject": "biology",
+      "teacherId": "u-teacher",
+      "timeLimit": 10,
+      "published": true,
+      "questions": [
+        { "id": "q1", "type": "single", "text": "Which part of the cell holds the DNA?", "options": ["Cytoplasm", "Nucleus", "Cell membrane", "Vacuole"], "correct": [1], "explain": "The nucleus is the control centre and holds the DNA." },
+        { "id": "q2", "type": "single", "text": "Which structure is found in plant cells but NOT in animal cells?", "options": ["Mitochondria", "Cell membrane", "Cell wall", "Nucleus"], "correct": [2], "explain": "Plant cells have a cell wall made of cellulose; animal cells do not." },
+        { "id": "q3", "type": "single", "text": "Where does cellular respiration release energy?", "options": ["Mitochondria", "Chloroplasts", "Vacuole", "Cell wall"], "correct": [0], "explain": "Mitochondria release energy from glucose." },
+        { "id": "q4", "type": "multi", "text": "Choose ALL parts found in a plant cell.", "options": ["Chloroplasts", "Cell wall", "Nucleus", "Large vacuole"], "correct": [0, 1, 2, 3], "explain": "A plant cell has all four of these structures." },
+        { "id": "q5", "type": "text", "text": "Translate into English: «клетка»", "answer": "cell", "explain": "клетка — cell" }
+      ]
+    },
+    {
+      "id": "t-chem-atom",
+      "title": "The atom — quiz",
+      "track": "science",
+      "subject": "chemistry",
+      "teacherId": "u-teacher",
+      "timeLimit": 10,
+      "published": true,
+      "questions": [
+        { "id": "q1", "type": "single", "text": "Which particle has a negative charge?", "options": ["Proton", "Neutron", "Electron", "Nucleus"], "correct": [2], "explain": "Electrons are negative, protons positive, neutrons neutral." },
+        { "id": "q2", "type": "single", "text": "The atomic number shows the number of…", "options": ["neutrons", "protons", "shells", "molecules"], "correct": [1], "explain": "Atomic number = number of protons." },
+        { "id": "q3", "type": "single", "text": "Oxygen has atomic number 8. How many electrons does a neutral oxygen atom have?", "options": ["6", "8", "16", "2"], "correct": [1], "explain": "In a neutral atom electrons = protons = 8." },
+        { "id": "q4", "type": "single", "text": "A solution has pH 3. It is…", "options": ["an acid", "neutral", "a base", "a salt"], "correct": [0], "explain": "pH below 7 means acid." },
+        { "id": "q5", "type": "text", "text": "What is the chemical formula of water?", "answer": "H2O|H₂O", "explain": "Water is H₂O." }
+      ]
+    },
+    {
+      "id": "t-phys-motion",
+      "title": "Motion and forces — quiz",
+      "track": "science",
+      "subject": "physics",
+      "teacherId": "u-teacher2",
+      "timeLimit": 12,
+      "published": true,
+      "questions": [
+        { "id": "q1", "type": "single", "text": "A bike travels 60 m in 12 s. What is its speed?", "options": ["5 m/s", "6 m/s", "12 m/s", "720 m/s"], "correct": [0], "explain": "v = s / t = 60 / 12 = 5 m/s." },
+        { "id": "q2", "type": "single", "text": "Force is measured in…", "options": ["joules", "watts", "newtons", "metres"], "correct": [2], "explain": "The unit of force is the newton (N)." },
+        { "id": "q3", "type": "single", "text": "A 2 kg ball accelerates at 3 m/s². What is the force?", "options": ["1.5 N", "5 N", "6 N", "9 N"], "correct": [2], "explain": "F = m × a = 2 × 3 = 6 N." },
+        { "id": "q4", "type": "single", "text": "Energy of motion is called…", "options": ["potential energy", "kinetic energy", "thermal energy", "nuclear energy"], "correct": [1], "explain": "Kinetic energy is the energy of a moving object." },
+        { "id": "q5", "type": "text", "text": "Speed in a given direction is called…", "answer": "velocity", "explain": "Velocity = speed + direction." }
+      ]
+    },
+    {
+      "id": "t-math-alg",
+      "title": "Алгебра: уравнения и проценты",
+      "track": "math",
+      "subject": "math",
+      "teacherId": "u-teacher2",
+      "timeLimit": 15,
+      "published": true,
+      "questions": [
+        { "id": "q1", "type": "single", "text": "Решите: 4x − 8 = 0", "options": ["x = −2", "x = 2", "x = 4", "x = 8"], "correct": [1], "explain": "4x = 8 → x = 2." },
+        { "id": "q2", "type": "single", "text": "Сколько корней у уравнения x² + 4 = 0 (в действительных числах)?", "options": ["0", "1", "2", "бесконечно много"], "correct": [0], "explain": "x² = −4 не имеет действительных решений." },
+        { "id": "q3", "type": "text", "text": "Найдите 15% от 200", "answer": "30", "explain": "200 × 15 / 100 = 30." },
+        { "id": "q4", "type": "single", "text": "Корни уравнения x² − 7x + 12 = 0", "options": ["1 и 12", "3 и 4", "−3 и −4", "2 и 6"], "correct": [1], "explain": "По теореме Виета: сумма 7, произведение 12 → 3 и 4." },
+        { "id": "q5", "type": "single", "text": "Цену 80 000 сум снизили на 25%. Новая цена:", "options": ["55 000", "60 000", "65 000", "75 000"], "correct": [1], "explain": "80 000 × 0,75 = 60 000." },
+        { "id": "q6", "type": "multi", "text": "Какие числа являются корнями уравнения x² = 9?", "options": ["3", "−3", "9", "0"], "correct": [0, 1], "explain": "x = ±3." }
+      ]
+    },
+    {
+      "id": "t-president",
+      "title": "Президентская школа: пробный тест",
+      "track": "president",
+      "subject": "logic",
+      "teacherId": "u-teacher",
+      "timeLimit": 15,
+      "published": true,
+      "questions": [
+        { "id": "q1", "type": "single", "text": "Продолжите ряд: 3, 6, 12, 24, …", "options": ["30", "36", "48", "60"], "correct": [2], "explain": "Каждое число умножается на 2." },
+        { "id": "q2", "type": "single", "text": "Продолжите ряд: 1, 4, 9, 16, 25, …", "options": ["30", "36", "49", "35"], "correct": [1], "explain": "Квадраты чисел: 6² = 36." },
+        { "id": "q3", "type": "single", "text": "Все кошки — животные. Мурка — кошка. Значит…", "options": ["Мурка — животное", "Все животные — кошки", "Мурка — не животное", "Ничего нельзя сказать"], "correct": [0], "explain": "Из двух утверждений следует, что Мурка — животное." },
+        { "id": "q4", "type": "text", "text": "У Али было 5 яблок, он отдал 2 и купил ещё 4. Сколько яблок стало?", "answer": "7", "explain": "5 − 2 + 4 = 7." },
+        { "id": "q5", "type": "single", "text": "Choose the correct word: She ___ to school every day.", "options": ["go", "goes", "going", "gone"], "correct": [1], "explain": "Present Simple, 3rd person: she goes." },
+        { "id": "q6", "type": "single", "text": "Продолжите ряд: 1, 1, 2, 3, 5, 8, …", "options": ["11", "12", "13", "16"], "correct": [2], "explain": "Каждое число — сумма двух предыдущих: 5 + 8 = 13." }
+      ]
+    },
+    {
+      "id": "t-uni",
+      "title": "Вуз: смешанный пробный тест",
+      "track": "university",
+      "subject": "mixed",
+      "teacherId": "u-teacher2",
+      "timeLimit": 20,
+      "published": true,
+      "questions": [
+        { "id": "q1", "type": "single", "text": "Вершина параболы y = x² − 4x + 1 находится в точке x =", "options": ["−2", "2", "4", "1"], "correct": [1], "explain": "x₀ = −b / 2a = 4 / 2 = 2." },
+        { "id": "q2", "type": "single", "text": "Какой органоид отвечает за фотосинтез?", "options": ["Митохондрия", "Хлоропласт", "Рибосома", "Ядро"], "correct": [1], "explain": "Фотосинтез идёт в хлоропластах." },
+        { "id": "q3", "type": "single", "text": "Сколько протонов в атоме углерода?", "options": ["4", "6", "12", "14"], "correct": [1], "explain": "Порядковый номер углерода — 6." },
+        { "id": "q4", "type": "single", "text": "Choose the correct form: If I ___ time, I will help you.", "options": ["have", "had", "will have", "would have"], "correct": [0], "explain": "First conditional: If + Present Simple, will + V." },
+        { "id": "q5", "type": "text", "text": "Решите: 2ˣ = 32. x = ?", "answer": "5", "explain": "2⁵ = 32." }
+      ]
+    }
+  ],
+  "teachers": [
+    { "id": "u-teacher", "name": "Мадина Каримова", "subject": "Биология и химия на английском", "bio": "Ведёт Science in English и подготовку в Президентскую школу." },
+    { "id": "u-teacher2", "name": "Тимур Расулов", "subject": "Математика и физика", "bio": "Готовит к олимпиадам и абитуриентскому тесту." }
+  ]
+}
