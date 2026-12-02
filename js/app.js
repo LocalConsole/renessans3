@@ -557,9 +557,6 @@ function viewLogin(mode = 'login') {
       <button class="btn btn-primary" type="submit">${mode === 'login' ? 'Войти' : 'Создать аккаунт'}</button>
       <div id="auth-msg" aria-live="polite"></div>
     </form>
-    ${mode === 'login' ? `<div class="demo-logins"><p class="muted" style="font-size:14px">Быстрый вход для проверки:</p>
-      <button class="btn btn-ghost btn-sm" data-demo="student">Ученик <span class="muted">student</span></button>
-      <button class="btn btn-ghost btn-sm" data-demo="teacher">Учитель <span class="muted">teacher</span></button></div>` : ''}
   </div></div></div>`;
   $$('[data-m]').forEach(b => b.onclick = () => location.hash = b.dataset.m === 'login' ? '#/login' : '#/register');
   let role = 'student';
@@ -567,8 +564,6 @@ function viewLogin(mode = 'login') {
     role = b.dataset.r; $$('[data-r]').forEach(x => x.setAttribute('aria-pressed', x === b));
     $('#grade-f').hidden = role !== 'student'; $('#subj-f').hidden = role !== 'teacher'; $('#code-f').hidden = role !== 'teacher';
   });
-  const DEMO = { student: 'student123', teacher: 'teacher123' };
-  $$('[data-demo]').forEach(b => b.onclick = async () => { const r = await S.login(b.dataset.demo, DEMO[b.dataset.demo]); if (r.user) { toast('Вы вошли как ' + r.user.name); go(r.user); } else toast(r.error); });
   $('#auth').onsubmit = async e => {
     e.preventDefault();
     const f = e.target; $$('.err', f).forEach(x => x.textContent = '');

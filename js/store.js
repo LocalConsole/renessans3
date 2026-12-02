@@ -29,13 +29,14 @@ function save() {
 }
 export const onChange = fn => listeners.add(fn);
 
-// Тестовые аккаунты для проверки (пароли — в README, сменить в кабинете разработчика)
+// Стартовые аккаунты. В коде хранятся только хэши паролей.
 const SEED_USERS = [
-  { id: 'u-dev', login: 'admin', pass: 'renessans-dev', name: 'Разработчик', role: 'dev' },
-  { id: 'u-teacher', login: 'teacher', pass: 'teacher123', name: 'Мадина Каримова', role: 'teacher', subject: 'Биология и химия на английском' },
-  { id: 'u-teacher2', login: 'teacher2', pass: 'teacher123', name: 'Тимур Расулов', role: 'teacher', subject: 'Математика и физика' },
-  { id: 'u-student', login: 'student', pass: 'student123', name: 'Азиз Ученик', role: 'student', grade: '8' }
+  { id: 'u-dev', login: 'admin', passHash: 'd614dea4f22fd215e82a5ae0243f852b56a19db5adb16f1f9c83a1860b2dc248', name: 'Разработчик', role: 'dev' },
+  { id: 'u-teacher', login: 'teacher', passHash: '04b915571aa9503004aecbeb4fe799c6734a6ae24e1f65c59e579ebe69f4167a', name: 'Мадина Каримова', role: 'teacher', subject: 'Биология и химия на английском' },
+  { id: 'u-teacher2', login: 'teacher2', passHash: '04b915571aa9503004aecbeb4fe799c6734a6ae24e1f65c59e579ebe69f4167a', name: 'Тимур Расулов', role: 'teacher', subject: 'Математика и физика' },
+  { id: 'u-student', login: 'student', passHash: 'e1c3a06ded42983bf383a960f15a352af270325640f5019366c6bad3108baf43', name: 'Азиз Ученик', role: 'student', grade: '8' }
 ];
+const OLD_ADMIN_HASH = 'e76b4ebf2ac5c821cfe857987f3b84f5b2743bf19fa59503a332448de776da6e';
 
 const pickContent = c => ({
   tracks: c.tracks || [], courses: c.courses || [], tests: c.tests || [], banners: c.banners || []
@@ -62,7 +63,7 @@ export async function init() {
     for (const u of SEED_USERS) {
       state.users.push({
         id: u.id, login: u.login, name: u.name, role: u.role, subject: u.subject || '', grade: u.grade || '',
-        bio: bios[u.id]?.bio || '', pass: await hash(u.pass), createdAt: Date.now()
+        bio: bios[u.id]?.bio || '', pass: u.passHash, createdAt: Date.now()
       });
     }
     save();
@@ -76,6 +77,9 @@ export async function init() {
     save();
     updated = true;
   }
+  // старый пароль админа из первой версии заменяем на новый
+  const admin = state.users.find(u => u.id === 'u-dev');
+  if (admin && admin.pass === OLD_ADMIN_HASH) { admin.pass = SEED_USERS[0].passHash; save(); }
   return { updated };
 }
 
